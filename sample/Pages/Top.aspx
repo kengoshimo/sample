@@ -12,6 +12,7 @@
         <div>
             <h1>git学習用</h1>
             <p>feature-loginに追加</p>
+            <p>conflict</p>
         </div>
     </form>
 </body>
