@@ -1,0 +1,13 @@
+-- Tasks テーブル作成スクリプト
+CREATE DATABASE TaskDb;
+GO
+USE TaskDb;
+GO
+CREATE TABLE dbo.Tasks
+(
+	Id UNIQUEIDENTIFIER PRIMARY KEY,
+	Title NVARCHAR(200) NOT NULL,
+	DueDate DATE NULL,
+	Priority NVARCHAR(20) NULL
+);
+GO

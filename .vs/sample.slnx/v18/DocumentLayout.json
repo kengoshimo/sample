@@ -5,6 +5,82 @@
     {
       "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\top.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\top.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\data\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\data\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\database\\create_tasks.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\database\\create_tasks.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\validators\\taskvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\validators\\taskvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\top.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\top.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\top.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\top.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\database\\create_tasks.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\database\\create_tasks.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\addtask.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\addtask.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\addtask.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\addtask.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\addtask.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\addtask.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\tasks.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\tasks.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\tasks.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\tasks.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\tasks.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\tasks.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\content\\dashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\content\\dashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\dashboard.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\dashboard.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,11 +90,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Dashboard.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Dashboard.aspx.designer.cs",
+              "RelativeDocumentMoniker": "sample\\Pages\\Dashboard.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Dashboard.aspx.designer.cs",
+              "RelativeToolTip": "sample\\Pages\\Dashboard.aspx.designer.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAABFwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T08:33:35.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "sample\\Pages\\Dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Dashboard.aspx.cs",
+              "RelativeToolTip": "sample\\Pages\\Dashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T08:33:03.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "dashboard.css",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Content\\dashboard.css",
+              "RelativeDocumentMoniker": "sample\\Content\\dashboard.css",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Content\\dashboard.css",
+              "RelativeToolTip": "sample\\Content\\dashboard.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-07-31T08:32:07.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Tasks.aspx",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Tasks.aspx",
+              "RelativeDocumentMoniker": "sample\\Pages\\Tasks.aspx",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Tasks.aspx",
+              "RelativeToolTip": "sample\\Pages\\Tasks.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-31T08:23:48.281Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -32,6 +160,191 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
               "WhenOpened": "2026-07-31T04:04:42.474Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddTask.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\AddTask.aspx.designer.cs",
+              "RelativeDocumentMoniker": "sample\\Pages\\AddTask.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\AddTask.aspx.designer.cs",
+              "RelativeToolTip": "sample\\Pages\\AddTask.aspx.designer.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAABFwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T08:23:12.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddTask.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\AddTask.aspx.cs",
+              "RelativeDocumentMoniker": "sample\\Pages\\AddTask.aspx.cs",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\AddTask.aspx.cs",
+              "RelativeToolTip": "sample\\Pages\\AddTask.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T08:22:51.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "sample\\Pages\\Dashboard.aspx",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Dashboard.aspx",
+              "RelativeToolTip": "sample\\Pages\\Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-31T08:32:41.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Tasks.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Tasks.aspx.designer.cs",
+              "RelativeDocumentMoniker": "sample\\Pages\\Tasks.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Tasks.aspx.designer.cs",
+              "RelativeToolTip": "sample\\Pages\\Tasks.aspx.designer.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAABFwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T08:24:25.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddTask.aspx",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\AddTask.aspx",
+              "RelativeDocumentMoniker": "sample\\Pages\\AddTask.aspx",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\AddTask.aspx",
+              "RelativeToolTip": "sample\\Pages\\AddTask.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-31T08:22:41.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Tasks.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Tasks.aspx.cs",
+              "RelativeDocumentMoniker": "sample\\Pages\\Tasks.aspx.cs",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Tasks.aspx.cs",
+              "RelativeToolTip": "sample\\Pages\\Tasks.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T08:24:04.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Web.config",
+              "RelativeDocumentMoniker": "sample\\Web.config",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Web.config",
+              "RelativeToolTip": "sample\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-31T07:22:31.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Data\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "sample\\Data\\TaskRepository.cs",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Data\\TaskRepository.cs",
+              "RelativeToolTip": "sample\\Data\\TaskRepository.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T07:22:06.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "create_tasks.sql ",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Database\\create_tasks.sql",
+              "RelativeDocumentMoniker": "sample\\Database\\create_tasks.sql",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Database\\create_tasks.sql",
+              "RelativeToolTip": "sample\\Database\\create_tasks.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-07-31T07:22:12.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "sample\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Models\\TaskItem.cs",
+              "RelativeToolTip": "sample\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T07:21:48.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskValidator.cs",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Validators\\TaskValidator.cs",
+              "RelativeDocumentMoniker": "sample\\Validators\\TaskValidator.cs",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Validators\\TaskValidator.cs",
+              "RelativeToolTip": "sample\\Validators\\TaskValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T07:21:54.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Top.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Top.aspx.designer.cs",
+              "RelativeDocumentMoniker": "sample\\Pages\\Top.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Top.aspx.designer.cs",
+              "RelativeToolTip": "sample\\Pages\\Top.aspx.designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T07:08:50.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Top.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Top.aspx.cs",
+              "RelativeDocumentMoniker": "sample\\Pages\\Top.aspx.cs",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Top.aspx.cs",
+              "RelativeToolTip": "sample\\Pages\\Top.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T07:08:41.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Content\\site.css",
+              "RelativeDocumentMoniker": "sample\\Content\\site.css",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Content\\site.css",
+              "RelativeToolTip": "sample\\Content\\site.css",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-07-31T07:14:09.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
             }
           ]
         }

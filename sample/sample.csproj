@@ -67,10 +67,39 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Content\dashboard.css" />
+    <Content Include="Content\site.css" />
+    <Content Include="Database\create_tasks.sql" />
+    <Content Include="Pages\AddTask.aspx" />
+    <Content Include="Pages\Dashboard.aspx" />
+    <Content Include="Pages\Tasks.aspx" />
     <Content Include="Pages\Top.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Data\TaskRepository.cs" />
+    <Compile Include="Models\TaskItem.cs" />
+    <Compile Include="Pages\AddTask.aspx.cs">
+      <DependentUpon>AddTask.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\AddTask.aspx.designer.cs">
+      <DependentUpon>AddTask.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Dashboard.aspx.cs">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Dashboard.aspx.designer.cs">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Tasks.aspx.cs">
+      <DependentUpon>Tasks.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pages\Tasks.aspx.designer.cs">
+      <DependentUpon>Tasks.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Pages\Top.aspx.cs">
       <DependentUpon>Top.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -79,6 +108,7 @@
       <DependentUpon>Top.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Validators\TaskValidator.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
