@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|c:\\users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\pages\\top.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{20B995FF-2E4C-4B7B-9786-165B9B824F34}|sample\\sample.csproj|solutionrelative:sample\\pages\\top.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Top.aspx",
+              "DocumentMoniker": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Top.aspx",
+              "RelativeDocumentMoniker": "sample\\Pages\\Top.aspx",
+              "ToolTip": "C:\\Users\\\u4E0B\u7530\u4E2D\u8B19\u4F0D\\source\\repos\\sample\\sample\\Pages\\Top.aspx",
+              "RelativeToolTip": "sample\\Pages\\Top.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-31T04:04:42.474Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
